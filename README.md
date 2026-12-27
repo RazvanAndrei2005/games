@@ -67,6 +67,23 @@ flutter run -d chrome
   3. Set the Server URL to `http://192.168.1.25:8090` and click **Save & Connect**.
   4. Make sure Windows Firewall allows inbound connections on TCP port `8090`.
 
+## Screenshots
+
+### Home Screen & Waiting Lobby
+| Home Screen (Create / Join / Browse Rooms) | Waiting Lobby (Shareable Room Code) |
+|---|---|
+| ![Home Screen](screenshots/01_home_screen.png) | ![Waiting Lobby](screenshots/02_waiting_lobby.png) |
+
+### Five in a Row (Gomoku • 2–4 Players)
+| 3-Player Match Start | Mid-Game & Live Chat | 5-in-a-Row Victory |
+|---|---|---|
+| ![3-Player Start](screenshots/03_3player_gomoku_start.png) | ![Gomoku Mid-Game](screenshots/04_gomoku_midgame.png) | ![Gomoku Victory](screenshots/05_gomoku_victory.png) |
+
+### Tic-Tac-Toe (Classic 3×3 • 2 Players)
+| Active Match | Diagonal Win & Rematch |
+|---|---|
+| ![Tic-Tac-Toe Mid-Game](screenshots/06_tictactoe_midgame.png) | ![Tic-Tac-Toe Victory](screenshots/07_tictactoe_victory.png) |
+
 ## Features
 - **Two game modes:** Five in a Row (Gomoku, 11×11 or 15×15) and classic Tic-Tac-Toe (3×3)
 - **2–4 player support** with distinct symbols & colors (`X`, `O`, `▲`, `■`)
